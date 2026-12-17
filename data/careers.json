@@ -23,28 +23,28 @@
       },
       "qa": [
         {
-          "question": "What does a typical day look like as a Pediatric APRN?",
-          "answer": "Most mornings start with well-child checkups, immunizations, and growth/developmental screenings. Afternoons usually bring acute visits—ear infections, sports physicals, asthma flare-ups, and reassuring worried parents."
+          "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
+          "answer": "I volunteered at a children's hospital in high school and loved seeing how nurses calmed anxious kids and parents. My schooling took about 6.5 years total: a 4-year Bachelor of Science in Nursing (BSN), 2 years of bedside pediatric ICU nursing experience, and a 2.5-year Master's (MSN) to become a certified Pediatric Nurse Practitioner."
         },
         {
-          "question": "What is the biggest difference between an RN and a Pediatric APRN?",
-          "answer": "As an APRN, you complete graduate-level training that lets you diagnose conditions, order and interpret lab tests, and prescribe medications independently or in collaboration with a pediatrician."
-        },
-        {
-          "question": "What high school classes or activities helped you prepare?",
-          "answer": "AP Biology, Chemistry, and Psychology gave me a strong foundation. Volunteering at a local children's camp and shadowing a clinic nurse also confirmed how much I loved working with kids."
+          "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
+          "answer": "Mornings are mostly well-child checkups, growth tracking, and vaccines, while afternoons bring sick visits like ear infections, rashes, or asthma flare-ups. Roughly 70–75% of my day is face-to-face with children and families, and 25–30% is charting notes, reviewing lab results, and messaging parents."
         },
         {
           "question": "What is the most rewarding part of your job?",
-          "answer": "Watching a newborn grow into a confident teenager—and knowing you helped their family feel heard and supported through every milestone."
+          "answer": "Watching a newborn grow into a confident teenager—and knowing you helped their family feel heard, informed, and supported through every milestone."
         },
         {
-          "question": "Testing 23456781",
-          "answer": "Testing 2345678"
+          "question": "What is one unexpected thing about this profession that surprised you once you started working?",
+          "answer": "How much of pediatrics is actually coaching and reassuring parents. You're rarely treating just one patient—you're partnering with the whole family."
         },
         {
-          "question": "New Question (click to edit)",
-          "answer": "Professional's answer (click to edit)."
+          "question": "How does your work schedule affect your work-life balance?",
+          "answer": "Working in an outpatient pediatric clinic gives me predictable weekday hours (8 AM–5 PM) with only occasional weekend call rotation, which leaves plenty of evening and weekend time for family."
+        },
+        {
+          "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
+          "answer": "You don't have to become a physician to lead patient care, diagnose, and prescribe! Shadow different roles early—NPs, PAs, therapists, and counselors—so you find the exact fit for your personality."
         }
       ]
     },
@@ -65,20 +65,28 @@
       },
       "qa": [
         {
-          "question": "Do Genetic Counselors spend more time in a lab or with patients?",
-          "answer": "Mostly with patients and doctors! While we understand the lab science deeply, our primary role is meeting with families, drawing family health trees (pedigrees), and explaining test results in plain language."
+          "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
+          "answer": "In AP Biology I fell in love with DNA and heredity, but I also knew I wanted to talk with people rather than work only in a lab. It took 6 years total: a 4-year bachelor's degree in Biology/Psychology followed by a 2-year accredited Master's in Genetic Counseling."
         },
         {
-          "question": "How long does it take to become a Genetic Counselor?",
-          "answer": "You earn a 4-year bachelor's degree (often in biology, genetics, or psychology), followed by a 2-year accredited Master's program in Genetic Counseling and passing the board exam."
+          "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
+          "answer": "I usually see 4 to 6 patients a day, spending about 50–60% of my shift in appointments drawing family pedigrees and explaining genetic test results, and 40–50% researching rare variants, coordinating lab orders, and writing summary letters for doctors and families."
         },
         {
-          "question": "What skills matter most in this profession?",
-          "answer": "Strong science curiosity combined with active listening and empathy. You are often helping people process emotional news while making informed medical choices."
+          "question": "What is the most rewarding part of your job?",
+          "answer": "Turning scary, confusing genetic information into an actionable plan—like helping a family catch a hereditary risk early so they can prevent illness altogether."
         },
         {
-          "question": "Why is genetic counseling growing so quickly right now?",
-          "answer": "DNA testing has become faster and more affordable, so hospitals need specialists who can accurately interpret results for cancer prevention, rare diseases, and personalized treatments."
+          "question": "What is one unexpected thing about this profession that surprised you once you started working?",
+          "answer": "How much detective work and emotional support is involved. Every family's story is unique, and half the job is listening empathetically while translating complex science into plain English."
+        },
+        {
+          "question": "How does your work schedule affect your work-life balance?",
+          "answer": "Genetic counseling is almost always a Monday–Friday daytime schedule with no overnight shifts or emergency call, making work-life balance one of the best in healthcare."
+        },
+        {
+          "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
+          "answer": "Explore careers that combine science with communication! Taking psychology or peer-counseling electives alongside biology and chemistry prepares you just as much as science classes do."
         }
       ]
     },
@@ -99,20 +107,28 @@
       },
       "qa": [
         {
-          "question": "Is speech therapy only for kids with a lisp or stutter?",
-          "answer": "Not at all! SLPs also help with language comprehension, social communication, voice disorders, augmentative communication devices (like speech tablets), and even safe swallowing in hospitals."
+          "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
+          "answer": "Watching a family member recover their speech after a stroke showed me how deeply communication connects us to everyone we love. My training took about 7 years: a 4-year bachelor's degree, a 2-year Master's in Speech-Language Pathology, and a 9-month supervised Clinical Fellowship Year."
         },
         {
-          "question": "What does a typical session with a student look like?",
-          "answer": "We turn therapy into engaging, structured games, storytelling, or interactive activities—so students stay motivated while practicing specific speech or language goals."
+          "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
+          "answer": "I spend about 65–70% of my day running individual and small-group therapy sessions using games, picture cards, and speech tablets, and about 30–35% writing progress notes, IEP goals, and evaluation reports."
         },
         {
-          "question": "What is required to become licensed?",
-          "answer": "A bachelor's degree, a 2-year Master's in Speech-Language Pathology, a supervised Clinical Fellowship Year (CFY), and passing the national Praxis exam."
+          "question": "What is the most rewarding part of your job?",
+          "answer": "Hearing a child say their first clear sentence or seeing a non-speaking student communicate independently with an assistive device for the very first time."
         },
         {
-          "question": "What advice would you give high schoolers interested in SLP?",
-          "answer": "Take anatomy, psychology, and public speaking or linguistics if offered, and ask a school SLP if you can observe or volunteer."
+          "question": "What is one unexpected thing about this profession that surprised you once you started working?",
+          "answer": "How broad the field actually is—SLPs don't just work on pronunciation; we also treat swallowing disorders in hospitals, memory/cognitive recovery, and voice therapy."
+        },
+        {
+          "question": "How does your work schedule affect your work-life balance?",
+          "answer": "Working in a school/outpatient setting gives me steady daytime hours and school breaks, so it's very sustainable long-term without late-night hospital shifts."
+        },
+        {
+          "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
+          "answer": "Observe a speech therapist at your own school or a local clinic! Seeing a real session in person will show you how creative and fun therapy can be."
         }
       ]
     },
@@ -133,20 +149,28 @@
       },
       "qa": [
         {
-          "question": "What is the difference between a Registered Dietitian and a nutritionist?",
-          "answer": "Anyone can call themselves a 'nutritionist,' but a Registered Dietitian (RDN) must complete accredited coursework, a Master's degree, 1,000+ supervised clinical hours, and pass a national board exam."
+          "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
+          "answer": "As a high school athlete, I saw firsthand how nutrition changed my energy and recovery—and I wanted to learn the real biochemistry behind food. Becoming an RDN took about 6–7 years: a 4-year bachelor's degree, a Master's degree, 1,000+ supervised clinical internship hours, and the national board exam."
         },
         {
-          "question": "Do dietitians just tell people to eat salads?",
-          "answer": "Never! We respect cultural foods, budgets, and personal preferences. Our goal is helping patients build realistic, enjoyable habits that improve lab numbers and energy."
+          "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
+          "answer": "I spend about 65% of my day counseling patients on realistic meal strategies and reading lab trends alongside doctors, and about 35% documenting nutrition assessments, updating care plans, and creating educational handouts."
         },
         {
-          "question": "Where else can dietitians work besides hospitals?",
-          "answer": "College and pro sports teams, schools, food companies, public health agencies, eating disorder clinics, and private telehealth practices."
+          "question": "What is the most rewarding part of your job?",
+          "answer": "Seeing a patient's blood sugar or cholesterol improve—and hearing them say they finally enjoy eating healthy without feeling stressed or restricted."
         },
         {
-          "question": "What subjects should I focus on in high school?",
-          "answer": "Biology, Chemistry, and Health Sciences are key—understanding how nutrients work in the body relies heavily on biochemistry."
+          "question": "What is one unexpected thing about this profession that surprised you once you started working?",
+          "answer": "How much psychology and cultural understanding matter. Nutrition isn't one-size-fits-all; you have to tailor plans around someone's budget, family traditions, and schedule."
+        },
+        {
+          "question": "How does your work schedule affect your work-life balance?",
+          "answer": "Outpatient and sports nutrition roles mostly follow standard daytime hours, and many dietitians also offer telehealth, giving great flexibility."
+        },
+        {
+          "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
+          "answer": "Take Chemistry and Biology seriously—nutrition is actually applied biochemistry! Also learn the difference between an accredited Registered Dietitian and an uncredentialed 'nutritionist'."
         }
       ]
     },
@@ -167,20 +191,28 @@
       },
       "qa": [
         {
-          "question": "Why is manual dexterity so important in dentistry?",
-          "answer": "We work in millimeter-level spaces inside the mouth! Hobbies like drawing, sculpting, playing an instrument, or model-building actually translate really well to dental hand skills."
+          "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
+          "answer": "I loved working with my hands—building models and sketching—and wanted a medical career where I could help people immediately. After 4 years of college (pre-dental sciences + DAT exam), I completed 4 years of dental school to earn my DDS (8 years total)."
         },
         {
-          "question": "How do dentists help patients who feel anxious in the chair?",
-          "answer": "Communication is everything. We explain each step before we do it, let patients raise a hand to pause anytime, and create a calm, judgment-free environment."
+          "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
+          "answer": "About 80% of my day is hands-on with patients doing exams, fillings, crowns, and reviewing 3D X-rays, while 20% goes to treatment notes, lab coordination, and managing my clinic team."
         },
         {
-          "question": "What is the schooling timeline after high school?",
-          "answer": "Four years of college (completing pre-dental science prerequisites and taking the DAT exam), followed by four years of dental school to earn a DDS or DMD degree."
+          "question": "What is the most rewarding part of your job?",
+          "answer": "Relieving someone's tooth pain right away—or helping a nervous patient realize they don't have to be afraid of the dentist anymore."
         },
         {
-          "question": "What surprises students most about being a General Dentist?",
-          "answer": "How much variety there is! One hour you're doing a cosmetic bonding, the next you're reading 3D scans, and you also get to run a small business and lead a team."
+          "question": "What is one unexpected thing about this profession that surprised you once you started working?",
+          "answer": "How much small-business leadership is involved if you own a practice. You're not only a doctor—you're also mentoring hygienists, assistants, and front-desk staff."
+        },
+        {
+          "question": "How does your work schedule affect your work-life balance?",
+          "answer": "Dentistry has one of the best work-life balances in medicine. Most practices run 4 to 4.5 days a week with almost no overnight emergencies."
+        },
+        {
+          "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
+          "answer": "Keep up a hobby that builds fine hand coordination—music, drawing, woodworking, or crafts—and ask your own family dentist if you can shadow for a morning!"
         }
       ]
     },
@@ -201,20 +233,28 @@
       },
       "qa": [
         {
-          "question": "What kinds of conditions do Endocrinologists treat most often?",
-          "answer": "Diabetes (Type 1 and Type 2), thyroid disorders (hypothyroidism/hyperthyroidism), bone health/osteoporosis, PCOS, and adrenal or pituitary gland imbalances."
+          "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
+          "answer": "I was fascinated by how tiny hormone signals control everything from growth to energy. Training took 13 years after high school: 4 years of college, 4 years of medical school, 3 years of Internal Medicine residency, and 2 years of Endocrinology fellowship."
         },
         {
-          "question": "Why did you choose Endocrinology over surgery or emergency medicine?",
-          "answer": "I love puzzle-solving and building long-term relationships. Hormones work like a delicate feedback loop, and seeing a patient's energy return once their levels are balanced is deeply satisfying."
+          "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
+          "answer": "I spend about 65–70% of my day meeting with patients—reviewing continuous glucose monitor (CGM) trends, thyroid ultrasounds, and medication adjustments—and 30–35% interpreting lab panels, answering portal messages, and charting."
         },
         {
-          "question": "How long is the training path to become board-certified?",
-          "answer": "4 years of college, 4 years of medical school, 3 years of Internal Medicine (or Pediatrics) residency, and 2–3 years of Endocrinology fellowship."
+          "question": "What is the most rewarding part of your job?",
+          "answer": "Seeing a patient who felt exhausted for months get their energy and life back once we pinpoint and balance their hormone levels."
         },
         {
-          "question": "How has technology changed Endocrinology recently?",
-          "answer": "Wearable continuous glucose monitors (CGMs) and automated insulin pumps have transformed diabetes care—patients and doctors can review real-time trends right from an app."
+          "question": "What is one unexpected thing about this profession that surprised you once you started working?",
+          "answer": "How fast wearable medical technology has changed our specialty—reviewing real-time smartphone glucose data with patients feels like partnering together on a live dashboard."
+        },
+        {
+          "question": "How does your work schedule affect your work-life balance?",
+          "answer": "Unlike surgery or emergency medicine, endocrinology is primarily clinic-based with steady daytime hours and rare overnight emergencies, which makes family life much easier to balance."
+        },
+        {
+          "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
+          "answer": "Focus on building strong study habits and curiosity—the path is a marathon, not a sprint, so pick a specialty whose daily puzzles you genuinely enjoy solving."
         }
       ]
     }
