@@ -1,0 +1,214 @@
+{
+  "siteTitle": "Beyond the Scrubs",
+  "home": {
+    "headline": "Discover Healthcare Careers Beyond the Typical Path",
+    "overview": "Healthcare is powered by far more than just emergency rooms and traditional physician tracks. Beyond the Scrubs introduces high school students to specialized, rewarding medical professions—combining clear career overviews with candid, real-life Q&As from practicing professionals.",
+    "heroImage": "assets/images/hero-medical.jpg"
+  },
+  "careers": [
+    {
+      "id": "pediatric-aprn",
+      "title": "Pediatric APRN",
+      "shortOverview": "Provide comprehensive primary and specialty medical care for infants, children, and teens while partnering closely with families.",
+      "detailedOverview": "A Pediatric Advanced Practice Registered Nurse (APRN)—often a Pediatric Nurse Practitioner—diagnoses illnesses, prescribes medications, performs developmental screenings, and leads preventive care for patients from birth through young adulthood.\n\nUnlike bedside nursing alone, Pediatric APRNs practice with high clinical autonomy in pediatric clinics, children's hospitals, and school-based health centers, blending medical expertise with family-centered communication.",
+      "education": "MSN or DNP + Pediatric Certification",
+      "setting": "Children's Hospitals & Clinics",
+      "focus": "Child & Adolescent Care",
+      "image": "assets/images/pediatric-aprn.jpg",
+      "professional": {
+        "name": "Sarah Jenkins, MSN, APRN, CPNP-PC",
+        "workplace": "Children's Wellness & Primary Care Clinic, Austin, TX",
+        "experience": "9 Years in Pediatric Practice",
+        "bio": "Sarah began her career as a pediatric ICU nurse before earning her Master of Science in Nursing. She now manages well-child visits, asthma action plans, and acute pediatric care."
+      },
+      "qa": [
+        {
+          "question": "What does a typical day look like as a Pediatric APRN?",
+          "answer": "Most mornings start with well-child checkups, immunizations, and growth/developmental screenings. Afternoons usually bring acute visits—ear infections, sports physicals, asthma flare-ups, and reassuring worried parents."
+        },
+        {
+          "question": "What is the biggest difference between an RN and a Pediatric APRN?",
+          "answer": "As an APRN, you complete graduate-level training that lets you diagnose conditions, order and interpret lab tests, and prescribe medications independently or in collaboration with a pediatrician."
+        },
+        {
+          "question": "What high school classes or activities helped you prepare?",
+          "answer": "AP Biology, Chemistry, and Psychology gave me a strong foundation. Volunteering at a local children's camp and shadowing a clinic nurse also confirmed how much I loved working with kids."
+        },
+        {
+          "question": "What is the most rewarding part of your job?",
+          "answer": "Watching a newborn grow into a confident teenager—and knowing you helped their family feel heard and supported through every milestone."
+        }
+      ]
+    },
+    {
+      "id": "genetic-counselor",
+      "title": "Genetic Counselor",
+      "shortOverview": "Translate complex DNA and inherited health risks into clear, compassionate guidance for patients and families.",
+      "detailedOverview": "Genetic Counselors are specialized healthcare professionals trained in both medical genetics and counseling. They evaluate family health histories, recommend appropriate genetic tests, and help patients understand what inherited results mean for their future.\n\nThey work across oncology, prenatal care, pediatrics, cardiology, and precision medicine—bridging cutting-edge genomic science with empathetic human support.",
+      "education": "Master's in Genetic Counseling (MS) + Board Cert",
+      "setting": "Hospitals, Labs & Specialty Clinics",
+      "focus": "Genomics & Patient Guidance",
+      "image": "assets/images/genetic-counselor.jpg",
+      "professional": {
+        "name": "Dr. Priya Nair, MS, CGC",
+        "workplace": "Midwest Regional Cancer & Genetics Center",
+        "experience": "7 Years in Clinical Genetics",
+        "bio": "Priya specializes in hereditary cancer risk assessment and helps families navigate complex genetic testing decisions with clarity and care."
+      },
+      "qa": [
+        {
+          "question": "Do Genetic Counselors spend more time in a lab or with patients?",
+          "answer": "Mostly with patients and doctors! While we understand the lab science deeply, our primary role is meeting with families, drawing family health trees (pedigrees), and explaining test results in plain language."
+        },
+        {
+          "question": "How long does it take to become a Genetic Counselor?",
+          "answer": "You earn a 4-year bachelor's degree (often in biology, genetics, or psychology), followed by a 2-year accredited Master's program in Genetic Counseling and passing the board exam."
+        },
+        {
+          "question": "What skills matter most in this profession?",
+          "answer": "Strong science curiosity combined with active listening and empathy. You are often helping people process emotional news while making informed medical choices."
+        },
+        {
+          "question": "Why is genetic counseling growing so quickly right now?",
+          "answer": "DNA testing has become faster and more affordable, so hospitals need specialists who can accurately interpret results for cancer prevention, rare diseases, and personalized treatments."
+        }
+      ]
+    },
+    {
+      "id": "speech-language-pathologist",
+      "title": "Speech-Language Pathologist",
+      "shortOverview": "Help children and adults overcome speech, language, communication, and swallowing challenges.",
+      "detailedOverview": "Speech-Language Pathologists (SLPs) assess, diagnose, and treat a wide range of communication and swallowing disorders—from helping a kindergartener pronounce sounds clearly to helping a stroke survivor regain speech.\n\nSLPs work in schools, hospitals, rehabilitation centers, and private practices, designing creative, personalized therapy plans that directly improve daily confidence and independence.",
+      "education": "Master's in Speech-Language Pathology (M.S./M.A.)",
+      "setting": "Schools, Hospitals & Rehab Centers",
+      "focus": "Communication & Swallowing",
+      "image": "assets/images/speech-pathologist.jpg",
+      "professional": {
+        "name": "Marcus Rivera, M.S., CCC-SLP",
+        "workplace": "Oakridge Unified School District & Pediatric Rehab",
+        "experience": "11 Years as a Licensed SLP",
+        "bio": "Marcus splits his week between elementary school speech therapy and outpatient pediatric rehabilitation, specializing in assistive communication technology."
+      },
+      "qa": [
+        {
+          "question": "Is speech therapy only for kids with a lisp or stutter?",
+          "answer": "Not at all! SLPs also help with language comprehension, social communication, voice disorders, augmentative communication devices (like speech tablets), and even safe swallowing in hospitals."
+        },
+        {
+          "question": "What does a typical session with a student look like?",
+          "answer": "We turn therapy into engaging, structured games, storytelling, or interactive activities—so students stay motivated while practicing specific speech or language goals."
+        },
+        {
+          "question": "What is required to become licensed?",
+          "answer": "A bachelor's degree, a 2-year Master's in Speech-Language Pathology, a supervised Clinical Fellowship Year (CFY), and passing the national Praxis exam."
+        },
+        {
+          "question": "What advice would you give high schoolers interested in SLP?",
+          "answer": "Take anatomy, psychology, and public speaking or linguistics if offered, and ask a school SLP if you can observe or volunteer."
+        }
+      ]
+    },
+    {
+      "id": "registered-dietitian",
+      "title": "Registered Dietitian",
+      "shortOverview": "Use evidence-based nutrition science to prevent disease, manage medical conditions, and fuel peak health.",
+      "detailedOverview": "A Registered Dietitian Nutritionist (RDN) is a credentialed food and nutrition expert who translates clinical research into practical, personalized eating plans. Unlike general wellness influencers, RDNs are trained in medical nutrition therapy.\n\nThey collaborate with physicians in hospitals, sports medicine clinics, and community health programs to manage diabetes, heart disease, food allergies, and athletic performance.",
+      "education": "Master's Degree + Supervised Internship + RD Exam",
+      "setting": "Hospitals, Sports Clinics & Private Practice",
+      "focus": "Medical Nutrition Therapy",
+      "image": "assets/images/registered-dietitian.jpg",
+      "professional": {
+        "name": "Elena Morales, MS, RDN, LD",
+        "workplace": "Metro Heart & Metabolic Health Institute",
+        "experience": "6 Years in Clinical Nutrition",
+        "bio": "Elena works alongside cardiologists and endocrinologists to help patients manage cholesterol, blood sugar, and sustainable everyday nutrition."
+      },
+      "qa": [
+        {
+          "question": "What is the difference between a Registered Dietitian and a nutritionist?",
+          "answer": "Anyone can call themselves a 'nutritionist,' but a Registered Dietitian (RDN) must complete accredited coursework, a Master's degree, 1,000+ supervised clinical hours, and pass a national board exam."
+        },
+        {
+          "question": "Do dietitians just tell people to eat salads?",
+          "answer": "Never! We respect cultural foods, budgets, and personal preferences. Our goal is helping patients build realistic, enjoyable habits that improve lab numbers and energy."
+        },
+        {
+          "question": "Where else can dietitians work besides hospitals?",
+          "answer": "College and pro sports teams, schools, food companies, public health agencies, eating disorder clinics, and private telehealth practices."
+        },
+        {
+          "question": "What subjects should I focus on in high school?",
+          "answer": "Biology, Chemistry, and Health Sciences are key—understanding how nutrients work in the body relies heavily on biochemistry."
+        }
+      ]
+    },
+    {
+      "id": "general-dentist",
+      "title": "General Dentist",
+      "shortOverview": "Protect oral health through preventive care, restorative procedures, and early detection of systemic conditions.",
+      "detailedOverview": "General Dentists are primary oral healthcare providers who diagnose and treat issues affecting the teeth, gums, and jaw. Beyond cleanings and fillings, they perform root canals, place crowns, interpret X-rays, and spot early signs of broader health conditions.\n\nCombining hands-on precision with artistic skill and patient relationships, dentistry offers strong work-life balance and opportunities to run your own practice.",
+      "education": "4-Year Dental School (DDS or DMD)",
+      "setting": "Private Practices & Community Clinics",
+      "focus": "Preventive & Restorative Oral Care",
+      "image": "assets/images/general-dentist.jpg",
+      "professional": {
+        "name": "Dr. David Kim, DDS",
+        "workplace": "BrightSmile Family Dental Associates",
+        "experience": "14 Years in General Dentistry",
+        "bio": "Dr. Kim leads a community family dental practice focused on gentle preventive care, digital 3D imaging, and mentoring pre-dental students."
+      },
+      "qa": [
+        {
+          "question": "Why is manual dexterity so important in dentistry?",
+          "answer": "We work in millimeter-level spaces inside the mouth! Hobbies like drawing, sculpting, playing an instrument, or model-building actually translate really well to dental hand skills."
+        },
+        {
+          "question": "How do dentists help patients who feel anxious in the chair?",
+          "answer": "Communication is everything. We explain each step before we do it, let patients raise a hand to pause anytime, and create a calm, judgment-free environment."
+        },
+        {
+          "question": "What is the schooling timeline after high school?",
+          "answer": "Four years of college (completing pre-dental science prerequisites and taking the DAT exam), followed by four years of dental school to earn a DDS or DMD degree."
+        },
+        {
+          "question": "What surprises students most about being a General Dentist?",
+          "answer": "How much variety there is! One hour you're doing a cosmetic bonding, the next you're reading 3D scans, and you also get to run a small business and lead a team."
+        }
+      ]
+    },
+    {
+      "id": "certified-endocrinologist",
+      "title": "Certified Endocrinologist",
+      "shortOverview": "Diagnose and treat hormone-related conditions including diabetes, thyroid disorders, and growth imbalances.",
+      "detailedOverview": "A Certified Endocrinologist is a physician (MD or DO) who specializes in the endocrine system—the network of glands that produce hormones regulating metabolism, growth, energy, and mood.\n\nBecause hormones affect nearly every organ in the body, endocrinologists act like medical detectives, using lab panels, continuous glucose technology, and long-term patient partnerships to restore balance.",
+      "education": "Med School + Internal Med Residency + Fellowship",
+      "setting": "Specialty Clinics & Academic Medical Centers",
+      "focus": "Hormones, Thyroid & Diabetes",
+      "image": "assets/images/endocrinologist.jpg",
+      "professional": {
+        "name": "Dr. Jordan Alverez, MD, FACE",
+        "workplace": "University Endocrine & Diabetes Care Center",
+        "experience": "12 Years in Endocrinology",
+        "bio": "Dr. Alverez treats complex thyroid conditions and Type 1/Type 2 diabetes, integrating wearable insulin pumps and continuous glucose monitors into patient care."
+      },
+      "qa": [
+        {
+          "question": "What kinds of conditions do Endocrinologists treat most often?",
+          "answer": "Diabetes (Type 1 and Type 2), thyroid disorders (hypothyroidism/hyperthyroidism), bone health/osteoporosis, PCOS, and adrenal or pituitary gland imbalances."
+        },
+        {
+          "question": "Why did you choose Endocrinology over surgery or emergency medicine?",
+          "answer": "I love puzzle-solving and building long-term relationships. Hormones work like a delicate feedback loop, and seeing a patient's energy return once their levels are balanced is deeply satisfying."
+        },
+        {
+          "question": "How long is the training path to become board-certified?",
+          "answer": "4 years of college, 4 years of medical school, 3 years of Internal Medicine (or Pediatrics) residency, and 2–3 years of Endocrinology fellowship."
+        },
+        {
+          "question": "How has technology changed Endocrinology recently?",
+          "answer": "Wearable continuous glucose monitors (CGMs) and automated insulin pumps have transformed diabetes care—patients and doctors can review real-time trends right from an app."
+        }
+      ]
+    }
+  ]
+}
