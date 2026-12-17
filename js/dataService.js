@@ -152,7 +152,7 @@ window.DataService = (function () {
       return { data: draft, source: "Browser Draft (Edit Mode)" };
     }
 
-    const res = await fetch(cfg.localDataPath, { cache: "no-store" });
+    const res = await fetch(`${cfg.localDataPath}?t=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) {
       throw new Error(`Failed to load ${cfg.localDataPath}: ${res.status}`);
     }
