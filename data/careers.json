@@ -10,41 +10,41 @@
       "id": "pediatric-aprn",
       "title": "Pediatric APRN",
       "shortOverview": "Provide comprehensive primary and specialty medical care for infants, children, and teens while partnering closely with families.",
-      "detailedOverview": "A Pediatric Advanced Registered Nurse (APRN) is a registered nurse who diagnoses and treats health conditions for infants through young adults. They focus on well-child visits (scheduled preventative checkups to track a child's development), diagnose and manage common children illnesses and chronic illnesses, and provide advice to parents on typical child health concerns.",
+      "detailedOverview": "A Pediatric Advanced Registered Nurse (APRN) is a registered nurse who diagnoses and treats health conditions for infants through young adults. They focus on well-child visits (scheduled preventative checkups to track a child's development), diagnose and manage common children illnesses and chronic illnesses, and provide advice to parents on typical child health concerns. Pediatric APRN's tend to work in primary care clinics, hospitals, and other community health settings.",
       "education": "MSN or DNP + Pediatric Certification",
       "setting": "Children's Hospitals & Clinics",
       "focus": "Child & Adolescent Care",
       "image": "assets/images/pediatric-aprn.jpg",
       "professional": {
-        "name": "Lynn Nochisaki",
+        "name": "Lynn Nochisaki, APRN",
         "workplace": "Pediatrics of Enfield, Enfield, CT",
         "experience": "9 Years in Pediatric Practice",
-        "bio": "Lynn Nochisaki earned her undergraduate degree in nursing, completed graduate-level coursework towards her master's degree, and ultimately obtained her APRN degree in nursing."
+        "bio": "Lynn Nochisaki earned her undergraduate degree in nursing, completed graduate-level coursework towards her master's degree, and ultimately obtained her APRN degree in nursing. Along with being a Pediatric APRN, Mrs. Nochisaki is also a part-time faculty member in the Quinnipiac School of Nursing."
       },
       "qa": [
         {
           "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
-          "answer": "\"I volunteered in high school in a local hospital and decided I wanted to be a nurse as I really enjoyed helping people.  My undergrad degree was bachelors in Nursing took 4 years and then I took part time classes for Masters over a few years , finishing the full time bit in 2 years for APRN degree/ masters in Nursing.\""
+          "answer": "I volunteered in high school in a local hospital and decided I wanted to be a nurse as I really enjoyed helping people.  My undergrad degree was bachelors in Nursing took 4 years and then I took part time classes for Masters over a few years , finishing the full time bit in 2 years for APRN degree/ masters in Nursing."
         },
         {
           "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
-          "answer": "\"As an APRN I have patients scheduled for well exams and sick visits all day 8-4.  Usually 16-20/ day.  The Well child visits are physicals, scheduled 30 minutes and go over all aspects of health and developmental in pediatrics with all ages, birth to 21yr. The sick visits are 15 minutes for acute problems, colds, flu, rashes. It always changes , each day is a bit different which keeps it interesting and keeps me thinking and learning. In between patients I try to chart on all these visit, sometimes catching up on charts close to lunch or from 4-5pm I have administrative time to finish these and also answering messages sent from the nurses, patients follow up phone calls.\""
+          "answer": "As an APRN I have patients scheduled for well exams and sick visits all day 8-4.  Usually 16-20/ day.  The Well child visits are physicals, scheduled 30 minutes and go over all aspects of health and developmental in pediatrics with all ages, birth to 21yr. The sick visits are 15 minutes for acute problems, colds, flu, rashes. It always changes , each day is a bit different which keeps it interesting and keeps me thinking and learning. In between patients I try to chart on all these visit, sometimes catching up on charts close to lunch or from 4-5pm I have administrative time to finish these and also answering messages sent from the nurses, patients follow up phone calls."
         },
         {
           "question": "What is the most rewarding part of your job?",
-          "answer": "\"Seeing the families and helping to keep them healthy and growing, explaining illness/ developmental milestones and watching the kids grow up is the most rewarding part.\""
+          "answer": "Seeing the families and helping to keep them healthy and growing, explaining illness/ developmental milestones and watching the kids grow up is the most rewarding part."
         },
         {
           "question": "What is one unexpected thing about this profession that surprised you once you started working?",
-          "answer": "\" The amount of anxiety and depression in children and adolescents, also the lack of mental health accessible quickly is a barrier. Also I did not expect to work long enough that some of my former patients are now parents and I get to see their kids too!\""
+          "answer": "The amount of anxiety and depression in children and adolescents, also the lack of mental health accessible quickly is a barrier. Also I did not expect to work long enough that some of my former patients are now parents and I get to see their kids too!"
         },
         {
           "question": "How does your work schedule affect your work-life balance?",
-          "answer": "\"I work 4 days now, but worked part time when my kids were younger so I was still able to do things with them, school events, scouts.  I try to do fun things on my days off and relax on the weekends.\""
+          "answer": "I work 4 days now, but worked part time when my kids were younger so I was still able to do things with them, school events, scouts.  I try to do fun things on my days off and relax on the weekends."
         },
         {
           "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
-          "answer": "\"Try to talk to people in the interested profession to get their point of view. It is really hard to shadow these days with all corporate organizations , but networking and talking to people are helpful.  Make sure you like sciences and have the drive to do hard things, also work life balance in college as well.\""
+          "answer": "Try to talk to people in the interested profession to get their point of view. It is really hard to shadow these days with all corporate organizations , but networking and talking to people are helpful.  Make sure you like sciences and have the drive to do hard things, also work life balance in college as well."
         }
       ]
     },
@@ -52,41 +52,41 @@
       "id": "genetic-counselor",
       "title": "Genetic Counselor",
       "shortOverview": "Translate complex DNA and inherited health risks into clear, compassionate guidance for patients and families.",
-      "detailedOverview": "Genetic Counselors are specialized healthcare professionals trained in both medical genetics and counseling. They evaluate family health histories, recommend appropriate genetic tests, and help patients understand what inherited results mean for their future.\n\nThey work across oncology, prenatal care, pediatrics, cardiology, and precision medicine—bridging cutting-edge genomic science with empathetic human support.",
+      "detailedOverview": "Genetic counselors are specialized healthcare professionals trained in both medical genetics and counseling. They will assess an individual or family's risk of obtaining an inherited condition. They will also educate patients about genetic diseases and testing options, as well as guide and support individuals who are adjusting to the effects of genetic diseases.\n\nGenetic counselors can choose to specialize in a particular area, such as cardiology, oncology, or neurology. Also, they typically work in hospitals, universities, and a variety of clinical settings.",
       "education": "Master's in Genetic Counseling (MS) + Board Cert",
       "setting": "Hospitals, Labs & Specialty Clinics",
       "focus": "Genomics & Patient Guidance",
       "image": "assets/images/genetic-counselor.jpg",
       "professional": {
-        "name": "Dr. Priya Nair, MS, CGC",
-        "workplace": "Midwest Regional Cancer & Genetics Center",
+        "name": "Jennifer Stroop, MS, CGC, LGC",
+        "workplace": "UConn Health, Farmington, CT",
         "experience": "7 Years in Clinical Genetics",
-        "bio": "Priya specializes in hereditary cancer risk assessment and helps families navigate complex genetic testing decisions with clarity and care."
+        "bio": "Jennifer Stroop earned a college degree in biology, as well as a master's degree in Genetic Counseling. Ms. Stroop is both a certified genetic counselor for the UConn Health Hereditary Cancer Program and part of the instructional faculty at the University of Connecticut for the Genetic Counseling Master's Degree Program."
       },
       "qa": [
         {
           "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
-          "answer": "In AP Biology I fell in love with DNA and heredity, but I also knew I wanted to talk with people rather than work only in a lab. It took 6 years total: a 4-year bachelor's degree in Biology/Psychology followed by a 2-year accredited Master's in Genetic Counseling."
+          "answer": "I loved genetics (and biology) in college. I worked with fruit flies for an independent study and discovered that lab/bench work was not my calling.  One of my professors recommended I look into genetic counseling. I have a college degree in biology and a master’s degree in Genetic Counseling (6 years post high school). I enjoy working in a field that combines basic science, working with people, and cancer prevention."
         },
         {
           "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
-          "answer": "I usually see 4 to 6 patients a day, spending about 50–60% of my shift in appointments drawing family pedigrees and explaining genetic test results, and 40–50% researching rare variants, coordinating lab orders, and writing summary letters for doctors and families."
+          "answer": "I am lucky to have clinic time in the morning, and then time in the afternoon for documentation, chart review, lab orders, follow-up."
         },
         {
           "question": "What is the most rewarding part of your job?",
-          "answer": "Turning scary, confusing genetic information into an actionable plan—like helping a family catch a hereditary risk early so they can prevent illness altogether."
+          "answer": "Helping patients understand genetic testing and what the results mean for themselves and their relatives."
         },
         {
           "question": "What is one unexpected thing about this profession that surprised you once you started working?",
-          "answer": "How much detective work and emotional support is involved. Every family's story is unique, and half the job is listening empathetically while translating complex science into plain English."
+          "answer": "How much time I spend talking about insurance coverage and potential costs."
         },
         {
           "question": "How does your work schedule affect your work-life balance?",
-          "answer": "Genetic counseling is almost always a Monday–Friday daytime schedule with no overnight shifts or emergency call, making work-life balance one of the best in healthcare."
+          "answer": "I was able to work part-time when my children were little. I’m still working on work-life balance."
         },
         {
           "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
-          "answer": "Explore careers that combine science with communication! Taking psychology or peer-counseling electives alongside biology and chemistry prepares you just as much as science classes do."
+          "answer": "This is from Ted Lasso, Season 4: “Don’t disappear when you feel inadequate.” We need you!"
         }
       ]
     },
@@ -94,41 +94,41 @@
       "id": "speech-language-pathologist",
       "title": "Speech-Language Pathologist",
       "shortOverview": "Help children and adults overcome speech, language, communication, and swallowing challenges.",
-      "detailedOverview": "Speech-Language Pathologists (SLPs) assess, diagnose, and treat a wide range of communication and swallowing disorders—from helping a kindergartener pronounce sounds clearly to helping a stroke survivor regain speech.\n\nSLPs work in schools, hospitals, rehabilitation centers, and private practices, designing creative, personalized therapy plans that directly improve daily confidence and independence.",
+      "detailedOverview": "Speech-Language Pathologists (SLPs) work to diagnose and treat conditions that affect one's ability to communicate and swallow. They can work with all age groups, from birth through old age. They will also work with individuals who have difficulty communicating due to developmental disorders, brain injuries, etc. SPC's can treat articulation disorders, language disorders, phonological disorders, and so many more. They also generally work in schools and healthcare facilities, such as private practices and outpatient clinics.",
       "education": "Master's in Speech-Language Pathology (M.S./M.A.)",
       "setting": "Schools, Hospitals & Rehab Centers",
       "focus": "Communication & Swallowing",
       "image": "assets/images/speech-pathologist.jpg",
       "professional": {
-        "name": "Marcus Rivera, M.S., CCC-SLP",
-        "workplace": "Oakridge Unified School District & Pediatric Rehab",
+        "name": "Christina Kuss, M.S., CCC-SLP",
+        "workplace": "Day Kimball Health, Putnam, CT",
         "experience": "11 Years as a Licensed SLP",
-        "bio": "Marcus splits his week between elementary school speech therapy and outpatient pediatric rehabilitation, specializing in assistive communication technology."
+        "bio": "Christina Kuss pursued her education in Speech-Language Pathology, earning her master's degree and obtaining her Certificate of Clinical Competence, allowing her to practice as a certified speech-language pathologist."
       },
       "qa": [
         {
           "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
-          "answer": "Watching a family member recover their speech after a stroke showed me how deeply communication connects us to everyone we love. My training took about 7 years: a 4-year bachelor's degree, a 2-year Master's in Speech-Language Pathology, and a 9-month supervised Clinical Fellowship Year."
+          "answer": "I originally did not want to work in healthcare. I wanted to work in education.  After a friend close to me sustained a traumatic brain injury and my grandmother was diagnosed with Parkinson’s, I saw how SLPs can work in a variety of settings including with adults.  Growing up I didn’t know too many people who worked in a hospital or clinical setting, but I always knew a traditional desk job wasn’t for me and I wanted something more flexible.  My schooling was 6.5 years total (4 years of undergrad and 2.5 years of grad school), and then my clinical fellowship training took 9 months.  So a little over 7 years from high school student to fully licensed and certified speech-language pathologist."
         },
         {
           "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
-          "answer": "I spend about 65–70% of my day running individual and small-group therapy sessions using games, picture cards, and speech tablets, and about 30–35% writing progress notes, IEP goals, and evaluation reports."
+          "answer": "Typically we aim to see patients 70% of our day.  Most days I work either 8-5 or 9-6 and have an hour for lunch and half an hour at the end of the day for documentation. I am fortunate to have buffer time in between patients.  In the outpatient setting you definitely have the most patient-facing time."
         },
         {
           "question": "What is the most rewarding part of your job?",
-          "answer": "Hearing a child say their first clear sentence or seeing a non-speaking student communicate independently with an assistive device for the very first time."
+          "answer": "The most rewarding part of my job is seeing a patient do something they couldn’t before.  Speaking, eating, and thinking are what I think make us the most human and I feel really fortunate to be able to treat all three.  I feel deeply fulfilled at work every day."
         },
         {
           "question": "What is one unexpected thing about this profession that surprised you once you started working?",
-          "answer": "How broad the field actually is—SLPs don't just work on pronunciation; we also treat swallowing disorders in hospitals, memory/cognitive recovery, and voice therapy."
+          "answer": "One thing that surprised me is how much insurance influences healthcare and focuses us to make decisions we would not otherwise."
         },
         {
           "question": "How does your work schedule affect your work-life balance?",
-          "answer": "Working in a school/outpatient setting gives me steady daytime hours and school breaks, so it's very sustainable long-term without late-night hospital shifts."
+          "answer": "I chose my work schedule myself, so I choose to work a short day on Fridays which has been great for work life balance. I do work some weekends which limits my social and family time but in general, I am fortunate to never have to do any work at home which I really like."
         },
         {
           "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
-          "answer": "Observe a speech therapist at your own school or a local clinic! Seeing a real session in person will show you how creative and fun therapy can be."
+          "answer": "My #1 piece of advice for students interested in healthcare would be to learn about implicit biases and systemic issues that impact the healthcare system. There’s some great books and podcasts out there about this topic. I’d also look into shadowing opportunities, volunteering, or any sort of work which gets you to be patient facing. That being said, so much of healthcare really is about customer service and I think my non-healthcare jobs in customer service ended up becoming invaluable later on."
         }
       ]
     },
@@ -136,41 +136,41 @@
       "id": "registered-dietitian",
       "title": "Registered Dietitian",
       "shortOverview": "Use evidence-based nutrition science to prevent disease, manage medical conditions, and fuel peak health.",
-      "detailedOverview": "A Registered Dietitian Nutritionist (RDN) is a credentialed food and nutrition expert who translates clinical research into practical, personalized eating plans. Unlike general wellness influencers, RDNs are trained in medical nutrition therapy.\n\nThey collaborate with physicians in hospitals, sports medicine clinics, and community health programs to manage diabetes, heart disease, food allergies, and athletic performance.",
+      "detailedOverview": "Registered Dietitian Nutritionist's (RDN) are food and nutrition experts, who use their knowledge to help patients improve their health with food. Their main responsibility is to create meal plans for people based on their specific needs, such as diets for diabetes, kidney disease, or everyday counseling. They may provide nutritional counseling and medical nutrition therapy as well.\n\nRDN's work in a variety of settings, such as hospitals, private practices, and food and nutrition related businesses.",
       "education": "Master's Degree + Supervised Internship + RD Exam",
       "setting": "Hospitals, Sports Clinics & Private Practice",
       "focus": "Medical Nutrition Therapy",
       "image": "assets/images/registered-dietitian.jpg",
       "professional": {
-        "name": "Elena Morales, MS, RDN, LD",
-        "workplace": "Metro Heart & Metabolic Health Institute",
+        "name": "Amy Corcoran, RDN",
+        "workplace": "Dietician Driven, Cheshire, CT",
         "experience": "6 Years in Clinical Nutrition",
-        "bio": "Elena works alongside cardiologists and endocrinologists to help patients manage cholesterol, blood sugar, and sustainable everyday nutrition."
+        "bio": "Amy Corcoran earned her bachelor's degree in Nutritional Science and pursued graduate studies in Health Promotion Science at the University of Connecticut. Ms. Corcoran is currently a registered dietician nutritionist and health writing at Dietician Driven."
       },
       "qa": [
         {
           "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
-          "answer": "As a high school athlete, I saw firsthand how nutrition changed my energy and recovery—and I wanted to learn the real biochemistry behind food. Becoming an RDN took about 6–7 years: a 4-year bachelor's degree, a Master's degree, 1,000+ supervised clinical internship hours, and the national board exam."
+          "answer": "I decided to go into healthcare, and particularly the field of nutrition, because it is so prevention-focused. I love that nutrition can not only help prevent chronic disease but also play a huge role in managing existing conditions and ultimately reducing healthcare costs. To become a registered dietitian, you need a master's degree and must complete a supervised internship that includes a minimum of 1,000 supervised practice hours across clinical, community, and food service settings."
         },
         {
           "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
-          "answer": "I spend about 65% of my day counseling patients on realistic meal strategies and reading lab trends alongside doctors, and about 35% documenting nutrition assessments, updating care plans, and creating educational handouts."
+          "answer": "As far as my typical day, I see anywhere from 4–8 patients, although we're generally expected to see around five patients per day. I also have introductory calls with prospective patients interested in working with us, as well as care coordination calls with therapists and physicians to discuss specific patient cases. For every hour I spend with a patient, there's probably another 5–15 minutes of administrative work that goes along with it."
         },
         {
           "question": "What is the most rewarding part of your job?",
-          "answer": "Seeing a patient's blood sugar or cholesterol improve—and hearing them say they finally enjoy eating healthy without feeling stressed or restricted."
+          "answer": "The most rewarding part of my job is knowing that the work we're doing can have a real impact beyond just nutrition. Whether that's helping someone prevent a surgery, reduce their reliance on medication, or improve their relationship with food and their overall self-confidence, it's incredibly fulfilling to see how nutrition can translate into so many different areas of someone's life."
         },
         {
           "question": "What is one unexpected thing about this profession that surprised you once you started working?",
-          "answer": "How much psychology and cultural understanding matter. Nutrition isn't one-size-fits-all; you have to tailor plans around someone's budget, family traditions, and schedule."
+          "answer": "The most rewarding part of my job is knowing that the work we're doing can have a real impact beyond just nutrition. Whether that's helping someone prevent a surgery, reduce their reliance on medication, or improve their relationship with food and their overall self-confidence, it's incredibly fulfilling to see how nutrition can translate into so many different areas of someone's life."
         },
         {
           "question": "How does your work schedule affect your work-life balance?",
-          "answer": "Outpatient and sports nutrition roles mostly follow standard daytime hours, and many dietitians also offer telehealth, giving great flexibility."
+          "answer": "In terms of work-life balance, I think one of the biggest challenges is that you have to be very present and engaged when working with patients. It's important to create boundaries around your time and intentionally schedule time for yourself so that you can show up feeling recharged and present for the people you're working with."
         },
         {
           "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
-          "answer": "Take Chemistry and Biology seriously—nutrition is actually applied biochemistry! Also learn the difference between an accredited Registered Dietitian and an uncredentialed 'nutritionist'."
+          "answer": "My number one piece of advice for students interested in healthcare is to find something that genuinely lights you up. Choose a path that feels aligned with who you are and what you're passionate about. There's almost too much advice out there sometimes, and I think it's easy to get caught up in what everyone else thinks you should do and lose sight of what your own intuition is telling you. At the end of the day, you want to build a career that feels meaningful to you!"
         }
       ]
     },
