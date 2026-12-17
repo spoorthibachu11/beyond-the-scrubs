@@ -1,0 +1,728 @@
+/* ==========================================================================
+   Beyond the Scrubs — Calm Clinical Light Blue & Warm Ivory Theme
+   ========================================================================== */
+
+:root {
+  --bg-page: #FAF8F5;          /* Warm Ivory */
+  --bg-surface: #FFFFFF;
+  --bg-soft-blue: #E0F2FE;     /* Soft Sky Tint */
+  --bg-qa-card: #EEF6FB;       /* Light Blue-tinted card inspired by Pic 3 */
+  --bg-qa-hover: #E2F0FA;
+  --accent: #0284C7;           /* Clinical Light/Medium Blue for crisp contrast */
+  --accent-bright: #38BDF8;    /* Light Blue accent */
+  --accent-dark: #0369A1;
+  --text-main: #0F172A;        /* Deep Slate Navy */
+  --text-muted: #475569;
+  --border-subtle: #DCE7F0;
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 10px 26px rgba(2, 132, 199, 0.09);
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --max-width: 1180px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: "Lora", Georgia, serif;
+  color: var(--text-main);
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Top Navigation (Pic 1 & Pic 2)
+   ========================================================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  color: var(--text-main);
+  font-family: "Lora", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.65rem;
+  flex-shrink: 0;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--bg-soft-blue);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}
+
+.nav-tab {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+  white-space: nowrap;
+}
+
+.nav-tab:hover {
+  background-color: var(--bg-soft-blue);
+  color: var(--accent-dark);
+}
+
+.nav-tab.active {
+  background-color: var(--accent);
+  color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.25);
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  width: 20px;
+  height: 2px;
+  background: var(--text-main);
+  display: block;
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 0.65rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.18s ease;
+}
+
+.btn-sm {
+  font-size: 0.82rem;
+  padding: 0.42rem 0.9rem;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+}
+
+.btn-secondary {
+  background: var(--bg-soft-blue);
+  color: var(--accent-dark);
+  border-color: #BAE6FD;
+}
+
+.btn-secondary:hover {
+  background: #BAE6FD;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-muted);
+  border-color: var(--border-subtle);
+}
+
+.btn-ghost:hover {
+  background: #FFFFFF;
+  color: var(--text-main);
+}
+
+.btn-danger-ghost {
+  background: #FEF2F2;
+  color: #B91C1C;
+  border-color: #FECACA;
+}
+
+.btn-danger-ghost:hover {
+  background: #FEE2E2;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+/* ==========================================================================
+   Main Container & Split Hero (Pic 1 & Pic 2)
+   ========================================================================== */
+
+.main-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 2.25rem 1.5rem 4rem;
+}
+
+.split-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2.5rem;
+  align-items: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--bg-soft-blue);
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+}
+
+.hero-text h1 {
+  font-size: clamp(1.75rem, 3vw, 2.45rem);
+  margin-bottom: 1rem;
+}
+
+.lead-text {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+.hero-media {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-soft-blue);
+  border: 1px solid var(--border-subtle);
+}
+
+.hero-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   Home Bottom 3-Column Career Grid (Pic 1)
+   ========================================================================== */
+
+.careers-grid-section {
+  margin-top: 3rem;
+}
+
+.section-header-row {
+  margin-bottom: 1.5rem;
+}
+
+.section-header-row h2 {
+  font-size: 1.7rem;
+  margin-bottom: 0.35rem;
+}
+
+.section-sub {
+  color: var(--text-muted);
+  margin: 0;
+  font-size: 0.96rem;
+}
+
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
+.career-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--accent-bright);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.career-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-top-color: var(--accent);
+}
+
+.career-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.career-card p {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  margin: 0;
+}
+
+.card-link-hint {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.career-card-add {
+  border: 2px dashed var(--accent-bright);
+  background: rgba(224, 242, 254, 0.35);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 170px;
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Career Detail View (Pic 2)
+   ========================================================================== */
+
+.career-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.glance-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.15rem;
+}
+
+.glance-pill {
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: var(--bg-soft-blue);
+  color: var(--accent-dark);
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+
+.detailed-overview p {
+  color: var(--text-muted);
+  margin: 0 0 0.85rem;
+}
+
+.detailed-overview p:last-child {
+  margin-bottom: 0;
+}
+
+/* Professional Spotlight Card */
+.pro-spotlight {
+  margin-top: 2rem;
+}
+
+.pro-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 5px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 1.6rem 1.8rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.pro-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--bg-soft-blue);
+  color: var(--accent-dark);
+  font-family: "Lora", Georgia, serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.pro-details h2 {
+  font-size: 1.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.pro-meta {
+  font-size: 0.92rem;
+  color: var(--accent-dark);
+  margin: 0 0 0.65rem;
+}
+
+.dot-sep {
+  margin: 0 0.4rem;
+}
+
+.pro-bio {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   Collapsible Q&A Cards (Pic 2 + Pic 3)
+   ========================================================================== */
+
+.qa-section {
+  margin-top: 2.5rem;
+}
+
+.qa-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.qa-header h2 {
+  font-size: 1.65rem;
+  margin-bottom: 0.25rem;
+}
+
+.qa-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.qa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.qa-card {
+  background: var(--bg-qa-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.qa-card.open {
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.qa-question-row {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 1.15rem 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  cursor: pointer;
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.qa-question-row:hover {
+  background: var(--bg-qa-hover);
+}
+
+.qa-toggle-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  color: var(--accent-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.qa-card.open .qa-toggle-icon {
+  background: var(--accent);
+  color: #FFFFFF;
+  border-color: var(--accent);
+}
+
+.qa-answer-panel {
+  display: none;
+  padding: 0 1.35rem 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.97rem;
+  border-top: 1px solid rgba(220, 231, 240, 0.7);
+  padding-top: 0.95rem;
+}
+
+.qa-card.open .qa-answer-panel {
+  display: block;
+}
+
+.qa-edit-actions {
+  margin-top: 0.75rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* ==========================================================================
+   Edit Mode Styles (?edit=1)
+   ========================================================================== */
+
+.edit-toolbar {
+  background: #0F172A;
+  color: #F8FAFC;
+  padding: 0.75rem 1.5rem;
+  border-bottom: 3px solid var(--accent-bright);
+}
+
+.edit-toolbar-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.edit-status {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.88rem;
+}
+
+.edit-badge {
+  background: var(--accent-bright);
+  color: #0F172A;
+  font-weight: 700;
+  font-size: 0.72rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+}
+
+.edit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.edit-toolbar .btn-ghost {
+  color: #E2E8F0;
+  border-color: #334155;
+}
+
+.edit-toolbar .btn-ghost:hover {
+  background: #1E293B;
+  color: #FFFFFF;
+}
+
+body.edit-mode [contenteditable="true"] {
+  outline: 2px dashed var(--accent-bright);
+  outline-offset: 4px;
+  border-radius: 6px;
+  cursor: text;
+}
+
+body.edit-mode [contenteditable="true"]:focus {
+  outline: 2px solid var(--accent);
+  background: rgba(224, 242, 254, 0.35);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.site-footer {
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  padding: 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.data-source-pill {
+  font-size: 0.78rem;
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  .career-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .split-hero {
+    grid-template-columns: 1fr;
+    padding: 1.65rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #FFFFFF;
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 0.75rem 1.5rem 1.25rem;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .nav-tab {
+    text-align: left;
+  }
+
+  .career-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pro-card {
+    flex-direction: column;
+  }
+}
