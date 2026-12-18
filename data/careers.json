@@ -2,14 +2,14 @@
   "siteTitle": "Beyond the Scrubs",
   "home": {
     "headline": "Discover Healthcare Careers Beyond the Typical Path",
-    "overview": "Healthcare is powered by far more than just emergency rooms and traditional physician tracks. Beyond the Scrubs introduces high school students to specialized, rewarding medical professions—combining clear career overviews with candid, real-life Q&As from practicing professionals.",
+    "overview": "Healthcare extends far beyond the emergency room and traditional physician roles. Beyond the Scrubs introduces high school students to the diverse career paths within the healthcare field, offering an inside look at specialized, fulfilling professions through combining clear career overviews with candid, real-life Q&As from practicing professionals.",
     "heroImage": "assets/images/hero-medical.jpg"
   },
   "careers": [
     {
       "id": "pediatric-aprn",
       "title": "Pediatric APRN",
-      "shortOverview": "Provide comprehensive primary and specialty medical care for infants, children, and teens while partnering closely with families.",
+      "shortOverview": "Provides specialized healthcare to infants, children, and adolescents by diagnosing and treating illnesses,  managing health conditions, and supporting overall health.",
       "detailedOverview": "A Pediatric Advanced Registered Nurse (APRN) is a registered nurse who diagnoses and treats health conditions for infants through young adults. They focus on well-child visits (scheduled preventative checkups to track a child's development), diagnose and manage common children illnesses and chronic illnesses, and provide advice to parents on typical child health concerns. Pediatric APRN's tend to work in primary care clinics, hospitals, and other community health settings.",
       "education": "MSN or DNP + Pediatric Certification",
       "setting": "Children's Hospitals & Clinics",
@@ -51,7 +51,7 @@
     {
       "id": "genetic-counselor",
       "title": "Genetic Counselor",
-      "shortOverview": "Translate complex DNA and inherited health risks into clear, compassionate guidance for patients and families.",
+      "shortOverview": "Helps individuals and families understand how genetic conditions may affect their health by assessing inherited risks and interpreting generic test results.",
       "detailedOverview": "Genetic counselors are specialized healthcare professionals trained in both medical genetics and counseling. They will assess an individual or family's risk of obtaining an inherited condition. They will also educate patients about genetic diseases and testing options, as well as guide and support individuals who are adjusting to the effects of genetic diseases.\n\nGenetic counselors can choose to specialize in a particular area, such as cardiology, oncology, or neurology. Also, they typically work in hospitals, universities, and a variety of clinical settings.",
       "education": "Master's in Genetic Counseling (MS) + Board Cert",
       "setting": "Hospitals, Labs & Specialty Clinics",
@@ -93,7 +93,7 @@
     {
       "id": "speech-language-pathologist",
       "title": "Speech-Language Pathologist",
-      "shortOverview": "Help children and adults overcome speech, language, communication, and swallowing challenges.",
+      "shortOverview": "Evaluates and treats individuals with speech, language, communication, voice, and swallowing disorders, and helps patients improve these abilities.",
       "detailedOverview": "Speech-Language Pathologists (SLPs) work to diagnose and treat conditions that affect one's ability to communicate and swallow. They can work with all age groups, from birth through old age. They will also work with individuals who have difficulty communicating due to developmental disorders, brain injuries, etc. SPC's can treat articulation disorders, language disorders, phonological disorders, and so many more. They also generally work in schools and healthcare facilities, such as private practices and outpatient clinics.",
       "education": "Master's in Speech-Language Pathology (M.S./M.A.)",
       "setting": "Schools, Hospitals & Rehab Centers",
@@ -135,7 +135,7 @@
     {
       "id": "registered-dietitian",
       "title": "Registered Dietitian",
-      "shortOverview": "Use evidence-based nutrition science to prevent disease, manage medical conditions, and fuel peak health.",
+      "shortOverview": "Assesses patients' nutritional needs and develops personalized nutritional plans to help manage health conditions and promote healthy eating habits.",
       "detailedOverview": "Registered Dietitian Nutritionist's (RDN) are food and nutrition experts, who use their knowledge to help patients improve their health with food. Their main responsibility is to create meal plans for people based on their specific needs, such as diets for diabetes, kidney disease, or everyday counseling. They may provide nutritional counseling and medical nutrition therapy as well.\n\nRDN's work in a variety of settings, such as hospitals, private practices, and food and nutrition related businesses.",
       "education": "Master's Degree + Supervised Internship + RD Exam",
       "setting": "Hospitals, Sports Clinics & Private Practice",
@@ -145,7 +145,7 @@
         "name": "Amy Corcoran, RDN",
         "workplace": "Dietician Driven, Cheshire, CT",
         "experience": "6 Years in Clinical Nutrition",
-        "bio": "Amy Corcoran earned her bachelor's degree in Nutritional Science and pursued graduate studies in Health Promotion Science at the University of Connecticut. Ms. Corcoran is currently a registered dietician nutritionist and health writing at Dietician Driven."
+        "bio": "Amy Corcoran earned her bachelor's degree in Nutritional Science and pursued graduate studies in Health Promotion Science at the University of Connecticut. Ms. Corcoran is currently a registered dietician nutritionist and health writer at Dietician Driven."
       },
       "qa": [
         {
@@ -177,84 +177,84 @@
     {
       "id": "general-dentist",
       "title": "General Dentist",
-      "shortOverview": "Protect oral health through preventive care, restorative procedures, and early detection of systemic conditions.",
-      "detailedOverview": "General Dentists are primary oral healthcare providers who diagnose and treat issues affecting the teeth, gums, and jaw. Beyond cleanings and fillings, they perform root canals, place crowns, interpret X-rays, and spot early signs of broader health conditions.\n\nCombining hands-on precision with artistic skill and patient relationships, dentistry offers strong work-life balance and opportunities to run your own practice.",
+      "shortOverview": "Protects oral health through preventive care, restorative procedures, and early detection of systemic conditions.",
+      "detailedOverview": "General Dentists are primary oral healthcare providers who focus on diagnosing, treating, and managing overall dental care. General dentists' main responsibility is preventing oral health issues through routine exams, diagnostic imaging, and preventive treatments. In addition, they provide restorative services, such as fillings and root canals.\n\nGeneral dentists also educate patients on proper oral hygiene practices, with their main goal being to maintain patients' oral health and prevent future dental complications.",
       "education": "4-Year Dental School (DDS or DMD)",
       "setting": "Private Practices & Community Clinics",
       "focus": "Preventive & Restorative Oral Care",
       "image": "assets/images/general-dentist.jpg",
       "professional": {
-        "name": "Dr. David Kim, DDS",
-        "workplace": "BrightSmile Family Dental Associates",
+        "name": "Dr. Danielle Green, DMD",
+        "workplace": "Norwich Dental Clinic, Norwich, CT",
         "experience": "14 Years in General Dentistry",
-        "bio": "Dr. Kim leads a community family dental practice focused on gentle preventive care, digital 3D imaging, and mentoring pre-dental students."
+        "bio": "Dr. Danielle Green earned her Doctor of Dental Medicine (DMD) degree from the University of Connecticut School of Dental Medicine, and completed a hospital residency in general dentistry at the University of Rochester at Strong Memorial Hospital. Dr. Green currently works as the lead dentist for the Department of Developmental Services for the Norwich dental Clinic."
       },
       "qa": [
         {
           "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
-          "answer": "I loved working with my hands—building models and sketching—and wanted a medical career where I could help people immediately. After 4 years of college (pre-dental sciences + DAT exam), I completed 4 years of dental school to earn my DDS (8 years total)."
+          "answer": "I have always loved children and biology. I received a large scholarship to go to The College of the Holy Cross in Worcester and got into the biology program. I was not premed but I loved all aspects of biology and medicine. \nDuring college several members of my family were sick and some passed away.  This was the early to mid 80’s and AIDS was new.  It was called GID Gay man’s immunodeficiency disease.  I knew that it was not only going to affect men.  To me it seems that we cured things that would kill you quickly and I just could not deal with long term illnesses like cancer. My advisor suggested I could go to dental school and do the first two years of medical school. \n I liked the idea of going to UCONN dental school and learning the medicine (we had a cadaver and dissected the entire body). I loved learning and felt great that no one would die in my chair. I did a hospital residency in New York which taught me a great deal and prepared me for my over 30 years in private practice. I left the office when the senior partners sold to a DSO. \nI was semi-retired and a friend from my autism support group called me.  Our sons were in their 20’s and had autism and DDS numbers.  That stands for the department of developmental services, formerly DMR dept of mental retardation. Apparently, they needed a dentist for our individuals who have developmental and/or intellectual disabilities. We are a free service through the state of Connecticut."
         },
         {
           "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
-          "answer": "About 80% of my day is hands-on with patients doing exams, fillings, crowns, and reviewing 3D X-rays, while 20% goes to treatment notes, lab coordination, and managing my clinic team."
+          "answer": "In private practice I did very little administrative work.  I worked on production and had a staff of insurance billers, book keepers and front desk personnel. We are a small clinic with no front desk person so I do more admin work but I still do more clinical work seeing my patients as well as the hygiene patients."
         },
         {
           "question": "What is the most rewarding part of your job?",
-          "answer": "Relieving someone's tooth pain right away—or helping a nervous patient realize they don't have to be afraid of the dentist anymore."
+          "answer": "The most rewarding part of my job is getting someone out of pain. I also love restoring smiles. Replacing front teeth can be such a confidence builder for our individuals."
         },
         {
           "question": "What is one unexpected thing about this profession that surprised you once you started working?",
-          "answer": "How much small-business leadership is involved if you own a practice. You're not only a doctor—you're also mentoring hygienists, assistants, and front-desk staff."
+          "answer": "The most surprising aspect of this job is that I thought it would be the disabled individuals that would cause me the most stress, however, it is not.  I find dealing with some unreasonable guardians frustrating as well as physicians who are indifferent and sometimes callous toward my patients.  The staff shortage to work with our individuals is also very frustrating."
         },
         {
           "question": "How does your work schedule affect your work-life balance?",
-          "answer": "Dentistry has one of the best work-life balances in medicine. Most practices run 4 to 4.5 days a week with almost no overnight emergencies."
+          "answer": "The work life balance is always challenging especially for women with children.  I am working more hours in my early 60’s than I did in my 30’s and 40’s.  My husband and I have a son that will need lifelong care so it can be exhausting, but we make it work.  I know we have Weds off and that is important."
         },
         {
           "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
-          "answer": "Keep up a hobby that builds fine hand coordination—music, drawing, woodworking, or crafts—and ask your own family dentist if you can shadow for a morning!"
+          "answer": "One of the most important things about any career is that you really need to love what you do. Yes, the money is important but as you age you will realize that time and those you choose to spend time with are the most important.  Health care and dentistry are not the wealth producing jobs they once were."
         }
       ]
     },
     {
       "id": "certified-endocrinologist",
       "title": "Certified Endocrinologist",
-      "shortOverview": "Diagnose and treat hormone-related conditions including diabetes, thyroid disorders, and growth imbalances.",
-      "detailedOverview": "A Certified Endocrinologist is a physician (MD or DO) who specializes in the endocrine system—the network of glands that produce hormones regulating metabolism, growth, energy, and mood.\n\nBecause hormones affect nearly every organ in the body, endocrinologists act like medical detectives, using lab panels, continuous glucose technology, and long-term patient partnerships to restore balance.",
+      "shortOverview": "Diagnoses and treats hormone related conditions including diabetes, thyroid disorders, and metabolic imbalances",
+      "detailedOverview": "A Certified Endocrinologist is a board certified physician who specializes in hormones. and the endocrine system. They can diagnose conditions, develop treatment plans, and prescribe medications to patients. Endocrinologists treat a wide range of conditions that affect your hormones, including calcium and bone conditions, diabetes, and endocrine cancers. \n\nEndocrinologists can also specialize in specific subspecialties within the field, such as diabetes and metabolism, endocrine oncology, and neuroendocrinology.",
       "education": "Med School + Internal Med Residency + Fellowship",
       "setting": "Specialty Clinics & Academic Medical Centers",
       "focus": "Hormones, Thyroid & Diabetes",
       "image": "assets/images/endocrinologist.jpg",
       "professional": {
-        "name": "Dr. Jordan Alverez, MD, FACE",
-        "workplace": "University Endocrine & Diabetes Care Center",
+        "name": "Dr. Francesco Celi, MD, MHSc",
+        "workplace": "UConn Health, Farmington, CT",
         "experience": "12 Years in Endocrinology",
-        "bio": "Dr. Alverez treats complex thyroid conditions and Type 1/Type 2 diabetes, integrating wearable insulin pumps and continuous glucose monitors into patient care."
+        "bio": "Dr. Francesco Celi earned his Doctor of Medicine (MD) degree and Master of Health Sciences (MHSc) degree. He is board-certified in Internal Medicine, with a subspecialty in Endocrinology, Diabetes, and Metabolism and specializes in treating hormonal and metabolic disorders. Dr. Celi currently serves and a Professor of Medicine and Chair of the Department of Medicine at UConn Health."
       },
       "qa": [
         {
           "question": "What inspired you to choose healthcare, and how long did your schooling and training take?",
-          "answer": "I was fascinated by how tiny hormone signals control everything from growth to energy. Training took 13 years after high school: 4 years of college, 4 years of medical school, 3 years of Internal Medicine residency, and 2 years of Endocrinology fellowship."
+          "answer": "I have always been fascinated by the biology and physiology of humans, and how this knowledge can be applied to treat acute and chronic diseases. I received my MD degree in Italy. School of Medicine there is immediately after high school and the course is six years. Thereafter I did my residency in geriatrics (four years) before moving to the United States where I worked for three years in research (molecular biology, no patient-related activity) before enrolling in the internal Medicine residency (three years) and then clinical fellowship in Endocrinology (two years). Not sure if the master’s in health sciences (clinical research) counts, that would be another three years. I maintain my board certification in Endocrinology, and this activity requires continuous medical education. In a word, we never stop studying…"
         },
         {
           "question": "Walk me through a typical day - roughly how much of your shift is spent with patients versus doing administrative work?",
-          "answer": "I spend about 65–70% of my day meeting with patients—reviewing continuous glucose monitor (CGM) trends, thyroid ultrasounds, and medication adjustments—and 30–35% interpreting lab panels, answering portal messages, and charting."
+          "answer": "My work is a mix of administrative (approximately 50% of my time), clinical and basic research (approximately 30% of my time), and clinical activities (approximately 20% of my time). No day is identical, but I usually start the day by looking at the electronic medical record program to reply to patients and to fill prescriptions. Then I meet with my administrative team and have several meetings with faculty and other colleagues. I do see research patients in the morning, and I have a half day clinic twice a week. In July I spent the entire month in inpatient consult."
         },
         {
           "question": "What is the most rewarding part of your job?",
-          "answer": "Seeing a patient who felt exhausted for months get their energy and life back once we pinpoint and balance their hormone levels."
+          "answer": "On the clinical side it is the joy of helping patients improve as they live through chronic conditions like diabetes and thyroid disease. On the administrative side, finding a solution that makes our work a bit easier. On the research side is the joy of making discoveries. For a fleeting moment I learnt something totally new!"
         },
         {
           "question": "What is one unexpected thing about this profession that surprised you once you started working?",
-          "answer": "How fast wearable medical technology has changed our specialty—reviewing real-time smartphone glucose data with patients feels like partnering together on a live dashboard."
+          "answer": "The importance of understanding what patients really seek from me. In a way every encounter approximates to an improv session: in 30” or less I need to understand what the patient really wants to achieve, their communication style, and the barriers they face. Unless I get it right I will be totally ineffective."
         },
         {
           "question": "How does your work schedule affect your work-life balance?",
-          "answer": "Unlike surgery or emergency medicine, endocrinology is primarily clinic-based with steady daytime hours and rare overnight emergencies, which makes family life much easier to balance."
+          "answer": "Emphasis on work…"
         },
         {
           "question": "What is one thing you wish someone had told you in high school, or your #1 piece of advice for students interested in healthcare?",
-          "answer": "Focus on building strong study habits and curiosity—the path is a marathon, not a sprint, so pick a specialty whose daily puzzles you genuinely enjoy solving."
+          "answer": "I was lucky because I truly enjoy what I am doing, and I am the first person in my family who is in the healthcare space. What I would say is that unless you really like what you are doing don’t get into medicine."
         }
       ]
     }
