@@ -30,13 +30,11 @@
     homeHeroImg: document.getElementById("home-hero-img"),
     careerCardsGrid: document.getElementById("career-cards-grid"),
     careerTitle: document.getElementById("career-title"),
-    careerPills: document.getElementById("career-pills"),
     careerDetailedOverview: document.getElementById("career-detailed-overview"),
     careerImage: document.getElementById("career-image"),
     proAvatar: document.getElementById("pro-avatar"),
     proName: document.getElementById("pro-name"),
     proWorkplace: document.getElementById("pro-workplace"),
-    proExperience: document.getElementById("pro-experience"),
     proBio: document.getElementById("pro-bio"),
     qaList: document.getElementById("qa-list"),
     btnExpandAll: document.getElementById("btn-expand-all"),
@@ -220,27 +218,6 @@
       els.careerImage.src = cfg.defaultCareerImage;
     };
 
-    // At-a-glance pills
-    els.careerPills.innerHTML = "";
-    [
-      { key: "education", label: career.education },
-      { key: "setting", label: career.setting },
-      { key: "focus", label: career.focus }
-    ].forEach((pillInfo) => {
-      const pill = document.createElement("span");
-      pill.className = "glance-pill";
-      pill.textContent = pillInfo.label;
-      if (editMode) {
-        ed.makeEditable(pill, (val) => {
-          if (val) {
-            career[pillInfo.key] = val;
-            persistDraft();
-          }
-        }, false);
-      }
-      els.careerPills.appendChild(pill);
-    });
-
     // Detailed overview paragraphs
     els.careerDetailedOverview.innerHTML = "";
     const paragraphs = (career.detailedOverview || "").split(/\n\s*\n/);
@@ -272,7 +249,6 @@
     els.proAvatar.textContent = getInitials(pro.name);
     els.proName.textContent = pro.name || "";
     els.proWorkplace.textContent = pro.workplace || "";
-    els.proExperience.textContent = pro.experience || "";
     els.proBio.textContent = pro.bio || "";
 
     if (editMode) {
@@ -285,16 +261,12 @@
         career.professional.workplace = val;
         persistDraft();
       }, false);
-      ed.makeEditable(els.proExperience, (val) => {
-        career.professional.experience = val;
-        persistDraft();
-      }, false);
       ed.makeEditable(els.proBio, (val) => {
         career.professional.bio = val;
         persistDraft();
       }, true);
     } else {
-      [els.proName, els.proWorkplace, els.proExperience, els.proBio].forEach((el) =>
+      [els.proName, els.proWorkplace, els.proBio].forEach((el) =>
         el.removeAttribute("contenteditable")
       );
     }
